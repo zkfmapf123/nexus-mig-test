@@ -1,0 +1,12 @@
+{
+  "name": "node-app",
+  "version": "1.0.0",
+  "description": "Nexus에서 패키지를 다운받아 테스트하는 Node.js 앱",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@test-nexus/hello-utils": "1.0.0"
+  }
+}

@@ -1,0 +1,8 @@
+# Nexus npm registry 설정
+# .env를 source 한 후 아래 명령으로 .npmrc 생성:
+#
+# source ../../.env
+# cat > .npmrc << EOF
+# registry=http://${NEXUS_URL}/repository/npm-group/
+# //${NEXUS_URL}/repository/npm-group/:_auth=$(echo -n "${NEXUS_USERNAME}:${NEXUS_PASSWORD}" | base64)
+# EOF

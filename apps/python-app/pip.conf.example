@@ -1,0 +1,8 @@
+# Nexus PyPI registry 설정
+# .env를 source 한 후 환경변수로 pip 사용:
+#
+# source ../../.env
+# pip install \
+#   --index-url http://${NEXUS_URL}/repository/pypi-group/simple/ \
+#   --trusted-host ${NEXUS_URL} \
+#   -r requirements.txt

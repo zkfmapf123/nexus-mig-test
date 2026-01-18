@@ -1,0 +1,37 @@
+# 환경설정 (민감정보)
+.env
+
+# Node.js
+node_modules/
+package-lock.json
+.npmrc
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.build-venv/
+pip.conf
+
+# Java
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# 테스트 결과
+.test-results
+
+# 로그
+*.log

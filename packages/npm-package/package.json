@@ -1,0 +1,12 @@
+{
+  "name": "@test-nexus/hello-utils",
+  "version": "1.0.0",
+  "description": "Nexus 테스트용 Node.js 유틸리티 패키지",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["nexus", "test", "utils"],
+  "author": "test",
+  "license": "MIT"
+}
